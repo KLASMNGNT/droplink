@@ -1,0 +1,17 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ],
+  "env": {
+    "VITE_SUPABASE_URL": "@supabase_url",
+    "VITE_SUPABASE_ANON_KEY": "@supabase_anon_key",
+    "VITE_PADDLE_CLIENT_TOKEN": "@paddle_client_token",
+    "VITE_PADDLE_ENVIRONMENT": "@paddle_environment",
+    "VITE_PADDLE_PRICE_ID": "@paddle_price_id"
+  }
+}
